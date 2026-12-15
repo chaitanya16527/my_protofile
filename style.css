@@ -21,9 +21,7 @@
     --max-width: 1180px;
 }
 
-/* =====================================================
-   RESET
-===================================================== */
+/* RESET */
 
 * {
     margin: 0;
@@ -71,9 +69,7 @@ ul {
     border-radius: 20px;
 }
 
-/* =====================================================
-   NAVIGATION
-===================================================== */
+/* NAVIGATION */
 
 .navbar {
     position: fixed;
@@ -81,17 +77,13 @@ ul {
     left: 0;
     width: 100%;
     z-index: 1000;
-
     padding: 20px 6%;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     background: rgba(11, 13, 14, 0.94);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-
     border-bottom: 1px solid rgba(201, 169, 110, 0.10);
 }
 
@@ -143,16 +135,13 @@ ul {
     display: none;
 }
 
-/* =====================================================
-   HERO
-===================================================== */
+/* HERO */
 
 .hero {
     min-height: 88vh;
     display: flex;
     align-items: center;
     position: relative;
-
     padding: 138px 6% 92px;
     overflow: hidden;
 }
@@ -164,13 +153,11 @@ ul {
     height: 560px;
     top: -250px;
     right: -200px;
-
     background: radial-gradient(
         circle,
         rgba(201,169,110,.12),
         transparent 65%
     );
-
     pointer-events: none;
 }
 
@@ -178,10 +165,8 @@ ul {
     max-width: var(--max-width);
     width: 100%;
     margin: auto;
-
     position: relative;
     z-index: 2;
-
     display: grid;
     grid-template-columns: minmax(0, 1fr) 176px;
     align-items: center;
@@ -196,12 +181,10 @@ ul {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-
     color: var(--champagne);
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 3px;
-
     margin-bottom: 25px;
 }
 
@@ -214,14 +197,11 @@ ul {
 
 .hero h1 {
     max-width: 780px;
-
     font-size: clamp(48px, 6.2vw, 82px);
     line-height: 1.02;
     letter-spacing: -4px;
-
     font-weight: 700;
     color: var(--ivory);
-
     margin-bottom: 25px;
 }
 
@@ -232,43 +212,30 @@ ul {
 
 .hero-description {
     max-width: 680px;
-
     font-size: 17px;
     color: var(--muted);
     line-height: 1.8;
-
     margin-bottom: 32px;
 }
 
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-/* PROFILE IMAGE */
+/* PROFILE PHOTO */
 
 .hero-portrait-wrap {
     display: flex;
     justify-content: center;
     align-items: center;
-
     width: 176px;
     height: 176px;
 }
 
 .hero-portrait {
     display: block;
-
     width: 156px;
     height: 156px;
-
     object-fit: cover;
     object-position: center 36%;
-
     border-radius: 50%;
     border: 1px solid rgba(201,169,110,.55);
-
     box-shadow:
         0 12px 38px rgba(0,0,0,.32),
         0 0 0 7px rgba(201,169,110,.045);
@@ -276,16 +243,19 @@ ul {
 
 /* BUTTONS */
 
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     padding: 13px 25px;
-
     border-radius: 4px;
     font-size: 14px;
-
     transition: .3s ease;
 }
 
@@ -312,9 +282,7 @@ ul {
     transform: translateY(-3px);
 }
 
-/* =====================================================
-   GENERAL SECTIONS
-===================================================== */
+/* GENERAL SECTIONS */
 
 section {
     padding: 110px 6%;
@@ -355,9 +323,7 @@ section {
     color: var(--muted);
 }
 
-/* =====================================================
-   ABOUT
-===================================================== */
+/* ABOUT */
 
 .about-grid {
     display: grid;
@@ -418,9 +384,7 @@ section {
     text-align: right;
 }
 
-/* =====================================================
-   SKILLS
-===================================================== */
+/* SKILLS */
 
 .skills-grid {
     display: grid;
@@ -483,9 +447,7 @@ section {
     border-radius: 2px;
 }
 
-/* =====================================================
-   AREAS OF INTEREST
-===================================================== */
+/* AREAS OF INTEREST */
 
 .learning-list {
     max-width: 950px;
@@ -521,9 +483,7 @@ section {
     max-width: 700px;
 }
 
-/* =====================================================
-   PROJECTS
-===================================================== */
+/* PROJECTS */
 
 .projects-grid {
     display: grid;
@@ -536,10 +496,8 @@ section {
     border: 1px solid rgba(255,255,255,.07);
     padding: 30px;
     min-height: 350px;
-
     display: flex;
     flex-direction: column;
-
     transition: .35s ease;
     position: relative;
     overflow: hidden;
@@ -572,9 +530,7 @@ section {
     margin-top: 25px;
 }
 
-/* =====================================================
-   EXPERIENCE TIMELINE
-===================================================== */
+/* EXPERIENCE */
 
 .timeline {
     max-width: 900px;
@@ -630,9 +586,7 @@ section {
     max-width: 700px;
 }
 
-/* =====================================================
-   EDUCATION
-===================================================== */
+/* EDUCATION */
 
 .education-grid {
     display: grid;
@@ -657,9 +611,7 @@ section {
     font-size: 14px;
 }
 
-/* =====================================================
-   CREDENTIALS
-===================================================== */
+/* CREDENTIALS */
 
 .credential-grid {
     display: grid;
@@ -672,7 +624,6 @@ section {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-
     padding: 25px;
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.075);
@@ -691,10 +642,8 @@ section {
     display: grid;
     place-items: center;
     margin-bottom: 20px;
-
     color: var(--champagne);
     border: 1px solid rgba(201,169,110,.28);
-
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -727,11 +676,9 @@ section {
     margin-top: auto;
     padding-top: 22px;
     padding-bottom: 4px;
-
     color: var(--champagne-light);
     font-size: 12px;
     letter-spacing: .4px;
-
     border-bottom: 1px solid rgba(201,169,110,.45);
     transition: .25s ease;
 }
@@ -745,9 +692,7 @@ section {
     border-color: var(--ivory);
 }
 
-/* =====================================================
-   PERSONALITY TRAITS
-===================================================== */
+/* PERSONALITY TRAITS */
 
 .goals-grid {
     display: grid;
@@ -784,9 +729,7 @@ section {
     font-size: 14px;
 }
 
-/* =====================================================
-   CONTACT
-===================================================== */
+/* CONTACT */
 
 .contact {
     text-align: center;
@@ -844,9 +787,7 @@ section {
     color: var(--champagne);
 }
 
-/* =====================================================
-   FOOTER
-===================================================== */
+/* FOOTER */
 
 footer {
     padding: 25px 6%;
@@ -856,9 +797,7 @@ footer {
     font-size: 12px;
 }
 
-/* =====================================================
-   RESPONSIVE DESIGN
-===================================================== */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 1050px) {
 
@@ -897,14 +836,11 @@ footer {
         top: 100%;
         left: 0;
         width: 100%;
-
         background: rgba(11,13,14,.98);
         border-bottom: 1px solid var(--border);
-
         display: none;
         flex-direction: column;
         align-items: center;
-
         padding: 25px;
         gap: 20px;
     }
