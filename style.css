@@ -1,6 +1,7 @@
-/* =========================================================
-   COLOR SYSTEM
-========================================================= */
+
+/* =====================================================
+   COLOR VARIABLES
+===================================================== */
 
 :root {
     --bg: #0B0D0E;
@@ -20,10 +21,9 @@
     --max-width: 1180px;
 }
 
-
-/* =========================================================
+/* =====================================================
    RESET
-========================================================= */
+===================================================== */
 
 * {
     margin: 0;
@@ -71,10 +71,9 @@ ul {
     border-radius: 20px;
 }
 
-
-/* =========================================================
+/* =====================================================
    NAVIGATION
-========================================================= */
+===================================================== */
 
 .navbar {
     position: fixed;
@@ -89,7 +88,7 @@ ul {
     justify-content: space-between;
     align-items: center;
 
-    background: rgba(11, 13, 14, 0.92);
+    background: rgba(11, 13, 14, 0.94);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
 
@@ -110,7 +109,7 @@ ul {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 22px;
 }
 
 .nav-links a {
@@ -144,10 +143,9 @@ ul {
     display: none;
 }
 
-
-/* =========================================================
-   HERO SECTION
-========================================================= */
+/* =====================================================
+   HERO
+===================================================== */
 
 .hero {
     min-height: 88vh;
@@ -176,23 +174,6 @@ ul {
     pointer-events: none;
 }
 
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 500px;
-    height: 500px;
-    bottom: -300px;
-    left: -200px;
-
-    background: radial-gradient(
-        circle,
-        rgba(128,107,74,.12),
-        transparent 65%
-    );
-
-    pointer-events: none;
-}
-
 .hero-container {
     max-width: var(--max-width);
     width: 100%;
@@ -203,7 +184,6 @@ ul {
 
     display: grid;
     grid-template-columns: minmax(0, 1fr) 176px;
-
     align-items: center;
     gap: clamp(34px, 6vw, 86px);
 }
@@ -266,8 +246,7 @@ ul {
     flex-wrap: wrap;
 }
 
-
-/* PROFILE PHOTO */
+/* PROFILE IMAGE */
 
 .hero-portrait-wrap {
     display: flex;
@@ -284,13 +263,10 @@ ul {
     width: 156px;
     height: 156px;
 
-    aspect-ratio: 1 / 1;
-
     object-fit: cover;
     object-position: center 36%;
 
     border-radius: 50%;
-
     border: 1px solid rgba(201,169,110,.55);
 
     box-shadow:
@@ -298,8 +274,7 @@ ul {
         0 0 0 7px rgba(201,169,110,.045);
 }
 
-
-/* HERO BUTTONS */
+/* BUTTONS */
 
 .btn {
     display: inline-flex;
@@ -337,31 +312,9 @@ ul {
     transform: translateY(-3px);
 }
 
-.scroll-indicator {
-    position: absolute;
-    bottom: 28px;
-    left: 6%;
-
-    display: flex;
-    align-items: center;
-    gap: 12px;
-
-    color: #777;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.scroll-line {
-    width: 40px;
-    height: 1px;
-    background: #555;
-}
-
-
-/* =========================================================
+/* =====================================================
    GENERAL SECTIONS
-========================================================= */
+===================================================== */
 
 section {
     padding: 110px 6%;
@@ -374,7 +327,6 @@ section {
 
 .section-alt {
     background: var(--bg-soft);
-
     border-top: 1px solid rgba(255,255,255,.025);
     border-bottom: 1px solid rgba(255,255,255,.025);
 }
@@ -403,15 +355,13 @@ section {
     color: var(--muted);
 }
 
-
-/* =========================================================
+/* =====================================================
    ABOUT
-========================================================= */
+===================================================== */
 
 .about-grid {
     display: grid;
     grid-template-columns: 1.2fr .8fr;
-
     gap: 80px;
     align-items: start;
 }
@@ -430,21 +380,17 @@ section {
 .profile-card {
     background: var(--surface);
     border: 1px solid var(--border);
-
     padding: 30px;
     position: relative;
 }
 
 .profile-card::before {
     content: "";
-
     position: absolute;
     top: 0;
     left: 0;
-
     width: 35px;
     height: 2px;
-
     background: var(--champagne);
 }
 
@@ -452,9 +398,7 @@ section {
     display: flex;
     justify-content: space-between;
     gap: 20px;
-
     padding: 16px 0;
-
     border-bottom: 1px solid rgba(255,255,255,.06);
 }
 
@@ -474,10 +418,9 @@ section {
     text-align: right;
 }
 
-
-/* =========================================================
+/* =====================================================
    SKILLS
-========================================================= */
+===================================================== */
 
 .skills-grid {
     display: grid;
@@ -487,10 +430,8 @@ section {
 
 .skill-card {
     padding: 28px;
-
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.07);
-
     transition: .35s ease;
 }
 
@@ -504,7 +445,6 @@ section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 15px;
     margin-bottom: 15px;
 }
@@ -537,18 +477,15 @@ section {
 .skill-tags span,
 .tech {
     padding: 5px 10px;
-
     border: 1px solid rgba(201,169,110,.20);
     color: var(--champagne);
-
     font-size: 11px;
     border-radius: 2px;
 }
 
-
-/* =========================================================
-   LEARNING / INTERESTS
-========================================================= */
+/* =====================================================
+   AREAS OF INTEREST
+===================================================== */
 
 .learning-list {
     max-width: 950px;
@@ -559,9 +496,7 @@ section {
     display: grid;
     grid-template-columns: 80px 1fr;
     gap: 30px;
-
     padding: 30px 0;
-
     border-bottom: 1px solid rgba(255,255,255,.07);
 }
 
@@ -586,10 +521,9 @@ section {
     max-width: 700px;
 }
 
-
-/* =========================================================
+/* =====================================================
    PROJECTS
-========================================================= */
+===================================================== */
 
 .projects-grid {
     display: grid;
@@ -600,7 +534,6 @@ section {
 .project-card {
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.07);
-
     padding: 30px;
     min-height: 350px;
 
@@ -608,38 +541,13 @@ section {
     flex-direction: column;
 
     transition: .35s ease;
-
     position: relative;
     overflow: hidden;
-}
-
-.project-card::after {
-    content: "";
-
-    position: absolute;
-    width: 150px;
-    height: 150px;
-
-    right: -80px;
-    bottom: -80px;
-
-    background: radial-gradient(
-        circle,
-        rgba(201,169,110,.12),
-        transparent 70%
-    );
-
-    transition: .4s ease;
-    pointer-events: none;
 }
 
 .project-card:hover {
     transform: translateY(-7px);
     border-color: var(--border);
-}
-
-.project-card:hover::after {
-    transform: scale(1.5);
 }
 
 .project-number {
@@ -664,10 +572,9 @@ section {
     margin-top: 25px;
 }
 
-
-/* =========================================================
+/* =====================================================
    EXPERIENCE TIMELINE
-========================================================= */
+===================================================== */
 
 .timeline {
     max-width: 900px;
@@ -677,12 +584,10 @@ section {
 
 .timeline::before {
     content: "";
-
     position: absolute;
     left: 7px;
     top: 0;
     bottom: 0;
-
     width: 1px;
     background: rgba(201,169,110,.25);
 }
@@ -700,12 +605,9 @@ section {
     position: absolute;
     left: 0;
     top: 5px;
-
     width: 15px;
     height: 15px;
-
     border-radius: 50%;
-
     background: var(--bg-soft);
     border: 1px solid var(--champagne);
 }
@@ -728,10 +630,9 @@ section {
     max-width: 700px;
 }
 
-
-/* =========================================================
+/* =====================================================
    EDUCATION
-========================================================= */
+===================================================== */
 
 .education-grid {
     display: grid;
@@ -741,7 +642,6 @@ section {
 
 .education-card {
     padding: 28px;
-
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.07);
 }
@@ -757,10 +657,9 @@ section {
     font-size: 14px;
 }
 
-
-/* =========================================================
-   CREDENTIALS & CERTIFICATES
-========================================================= */
+/* =====================================================
+   CREDENTIALS
+===================================================== */
 
 .credential-grid {
     display: grid;
@@ -770,16 +669,13 @@ section {
 
 .credential-card {
     min-height: 230px;
-
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 
     padding: 25px;
-
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.075);
-
     transition: .3s ease;
 }
 
@@ -792,10 +688,8 @@ section {
 .credential-icon {
     width: 42px;
     height: 42px;
-
     display: grid;
     place-items: center;
-
     margin-bottom: 20px;
 
     color: var(--champagne);
@@ -830,17 +724,15 @@ section {
     display: inline-flex;
     align-items: center;
     gap: 9px;
-
     margin-top: auto;
     padding-top: 22px;
+    padding-bottom: 4px;
 
     color: var(--champagne-light);
     font-size: 12px;
     letter-spacing: .4px;
 
     border-bottom: 1px solid rgba(201,169,110,.45);
-    padding-bottom: 4px;
-
     transition: .25s ease;
 }
 
@@ -853,10 +745,9 @@ section {
     border-color: var(--ivory);
 }
 
-
-/* =========================================================
+/* =====================================================
    PERSONALITY TRAITS
-========================================================= */
+===================================================== */
 
 .goals-grid {
     display: grid;
@@ -866,10 +757,8 @@ section {
 
 .goal-card {
     padding: 35px 30px;
-
     background: var(--surface);
     border: 1px solid rgba(255,255,255,.07);
-
     transition: .35s ease;
 }
 
@@ -895,36 +784,14 @@ section {
     font-size: 14px;
 }
 
-
-/* =========================================================
+/* =====================================================
    CONTACT
-========================================================= */
+===================================================== */
 
 .contact {
     text-align: center;
     position: relative;
     overflow: hidden;
-}
-
-.contact::before {
-    content: "";
-
-    position: absolute;
-    width: 500px;
-    height: 500px;
-
-    left: 50%;
-    top: 50%;
-
-    transform: translate(-50%,-50%);
-
-    background: radial-gradient(
-        circle,
-        rgba(201,169,110,.07),
-        transparent 70%
-    );
-
-    pointer-events: none;
 }
 
 .contact-container {
@@ -947,7 +814,6 @@ section {
 
 .social-links {
     margin-top: 35px;
-
     display: flex;
     justify-content: center;
     gap: 12px;
@@ -956,10 +822,8 @@ section {
 
 .social-link {
     padding: 10px 18px;
-
     border: 1px solid rgba(255,255,255,.12);
     color: var(--text);
-
     font-size: 13px;
     transition: .3s ease;
 }
@@ -970,34 +834,40 @@ section {
     transform: translateY(-3px);
 }
 
+.contact-email {
+    margin-top: 22px;
+    font-size: 14px;
+    color: var(--muted);
+}
 
-/* =========================================================
+.contact-email a:hover {
+    color: var(--champagne);
+}
+
+/* =====================================================
    FOOTER
-========================================================= */
+===================================================== */
 
 footer {
     padding: 25px 6%;
-
     border-top: 1px solid rgba(255,255,255,.06);
-
     text-align: center;
     color: #68645D;
     font-size: 12px;
 }
 
-
-/* =========================================================
+/* =====================================================
    RESPONSIVE DESIGN
-========================================================= */
+===================================================== */
 
 @media (max-width: 1050px) {
 
     .nav-links {
-        gap: 15px;
+        gap: 12px;
     }
 
     .nav-links a {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .projects-grid {
@@ -1008,7 +878,6 @@ footer {
         gap: 45px;
     }
 }
-
 
 @media (max-width: 900px) {
 
@@ -1027,7 +896,6 @@ footer {
         position: absolute;
         top: 100%;
         left: 0;
-
         width: 100%;
 
         background: rgba(11,13,14,.98);
@@ -1060,7 +928,6 @@ footer {
     }
 }
 
-
 @media (max-width: 650px) {
 
     .hero {
@@ -1075,9 +942,7 @@ footer {
 
     .hero-portrait-wrap {
         grid-row: 1;
-
         justify-content: flex-start;
-
         width: 100%;
         height: auto;
     }
@@ -1085,7 +950,6 @@ footer {
     .hero-portrait {
         width: 104px;
         height: 104px;
-
         box-shadow:
             0 8px 24px rgba(0,0,0,.28),
             0 0 0 4px rgba(201,169,110,.04);
@@ -1107,7 +971,8 @@ footer {
     .skills-grid,
     .projects-grid,
     .goals-grid,
-    .education-grid {
+    .education-grid,
+    .credential-grid {
         grid-template-columns: 1fr;
     }
 
@@ -1128,27 +993,14 @@ footer {
         max-width: 62%;
     }
 
-    .credential-grid {
-        grid-template-columns: 1fr;
-    }
-
     .credential-card {
         min-height: 205px;
-    }
-
-    .scroll-indicator {
-        display: none;
     }
 
     .section-heading {
         margin-bottom: 42px;
     }
 }
-
-
-/* =========================================================
-   ACCESSIBILITY
-========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
