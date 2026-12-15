@@ -1,12 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio of Chaitanya Kumar Yedoti, a final-year B.Tech CSE Data Science student.">
+    <meta name="description" content="Portfolio of Chaitanya Kumar Yedoti, B.Tech CSE Data Science student.">
     <title>Chaitanya Kumar Yedoti | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 
     <!-- NAVIGATION -->
@@ -17,12 +21,13 @@
         <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation">☰</label>
 
         <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#credentials">Credentials</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#credentials">Credentials</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -40,9 +45,8 @@
                     I'm Chaitanya Kumar Yedoti, a final-year B.Tech student
                     specializing in Computer Science and Engineering
                     (Data Science). I'm interested in Generative AI,
-                    Cloud Computing and Web Development, and I enjoy
-                    developing practical skills through projects and
-                    continuous learning.
+                    Cloud Computing and Web Development. I enjoy developing
+                    practical skills through projects and continuous learning.
                 </p>
 
                 <div class="hero-buttons">
@@ -53,16 +57,11 @@
 
             <div class="hero-portrait-wrap">
                 <img
-                    class="hero-portrait"
-                    src="profile-photo.png"
-                    alt="Portrait of Chaitanya Kumar Yedoti">
+                    src="./profile-photo.png"
+                    alt="Chaitanya Kumar Yedoti"
+                    class="hero-portrait">
             </div>
 
-        </div>
-
-        <div class="scroll-indicator">
-            <span class="scroll-line"></span>
-            Scroll to explore
         </div>
     </section>
 
@@ -120,7 +119,7 @@
 
                     <div class="profile-row">
                         <span class="label">Graduation</span>
-                        <span class="value">Final Year – 2027</span>
+                        <span class="value">2027</span>
                     </div>
 
                     <div class="profile-row">
@@ -129,7 +128,7 @@
                     </div>
 
                     <div class="profile-row">
-                        <span class="label">Areas of Interest</span>
+                        <span class="label">Interests</span>
                         <span class="value">Generative AI, Cloud Computing, Web Development</span>
                     </div>
                 </div>
@@ -152,8 +151,8 @@
 
                 <article class="skill-card">
                     <div class="skill-top">
-                        <h3>Python</h3>
-                        <span class="skill-status">Programming</span>
+                        <h3>Programming</h3>
+                        <span class="skill-status">Technical Skill</span>
                     </div>
                     <p>Programming fundamentals and Python-based problem solving.</p>
                     <div class="skill-tags">
@@ -188,8 +187,8 @@
 
                 <article class="skill-card">
                     <div class="skill-top">
-                        <h3>Tools</h3>
-                        <span class="skill-status">Development Tools</span>
+                        <h3>Development Tools</h3>
+                        <span class="skill-status">Tools</span>
                     </div>
                     <p>Tools used for coding and project version management.</p>
                     <div class="skill-tags">
@@ -203,7 +202,7 @@
                         <h3>Core Concepts</h3>
                         <span class="skill-status">Fundamentals</span>
                     </div>
-                    <p>Foundational concepts used in programming and software development.</p>
+                    <p>Foundational concepts used in programming and development.</p>
                     <div class="skill-tags">
                         <span>OOP</span>
                         <span>Basic Data Structures</span>
@@ -233,7 +232,7 @@
             <div class="section-heading">
                 <div class="section-number">03 / AREAS OF INTEREST</div>
                 <h2>What I want to explore.</h2>
-                <p>These are the areas of interest stated in my resume.</p>
+                <p>Areas of interest stated in my resume.</p>
             </div>
 
             <div class="learning-list">
@@ -242,7 +241,7 @@
                     <div class="learning-number">01</div>
                     <div class="learning-content">
                         <h3>Generative AI</h3>
-                        <p>Exploring Generative AI and its potential applications in software and technology.</p>
+                        <p>Exploring Generative AI and its potential applications in technology.</p>
                     </div>
                 </article>
 
@@ -250,7 +249,7 @@
                     <div class="learning-number">02</div>
                     <div class="learning-content">
                         <h3>Cloud Computing</h3>
-                        <p>Developing an understanding of cloud concepts through learning and practical cloud skills labs.</p>
+                        <p>Developing an understanding of cloud concepts through learning and practical labs.</p>
                     </div>
                 </article>
 
@@ -258,7 +257,7 @@
                     <div class="learning-number">03</div>
                     <div class="learning-content">
                         <h3>Web Development</h3>
-                        <p>Building web interfaces using HTML, CSS and Bootstrap, and strengthening my web development foundation.</p>
+                        <p>Building web interfaces using HTML, CSS and Bootstrap.</p>
                     </div>
                 </article>
 
@@ -273,7 +272,7 @@
             <div class="section-heading">
                 <div class="section-number">04 / PROJECTS</div>
                 <h2>Things I've built.</h2>
-                <p>Only the three projects included in my resume are listed here.</p>
+                <p>Projects included in my resume.</p>
             </div>
 
             <div class="projects-grid">
@@ -296,9 +295,9 @@
                     <div class="project-number">PROJECT 02</div>
                     <h3>Taskly – Task Management App</h3>
                     <p>
-                        Developed a task management application interface
-                        to organize and track daily tasks, with a focus on
-                        a clear and user-friendly experience.
+                        Developed a task management application to organize
+                        and track daily tasks, with a focus on a clear and
+                        user-friendly experience.
                     </p>
                     <div class="project-tech">
                         <span class="tech">Task Management</span>
@@ -410,7 +409,7 @@
 
             <div class="section-heading">
                 <div class="section-number">07 / VERIFIED DOCUMENTS</div>
-                <h2>Credentials &amp; certificates.</h2>
+                <h2>Credentials &amp; Certificates.</h2>
                 <p>
                     Selected certificates and internship credentials.
                     Open each document to view the original certificate.
@@ -420,7 +419,7 @@
             <div class="credential-grid">
 
                 <article class="credential-card">
-                    <div class="credential-icon" aria-hidden="true">PDF</div>
+                    <div class="credential-icon">PDF</div>
 
                     <div class="credential-content">
                         <div class="credential-provider">NPTEL · JAN–APR 2026</div>
@@ -429,16 +428,15 @@
                     </div>
 
                     <a class="credential-link"
-                       href="documents/nptel-cloud-computing.pdf"
+                       href="./documents/nptel-cloud-computing.pdf"
                        target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Open NPTEL Cloud Computing certificate">
-                        View Credential <span aria-hidden="true">↗</span>
+                       rel="noopener noreferrer">
+                        View Credential <span>↗</span>
                     </a>
                 </article>
 
                 <article class="credential-card">
-                    <div class="credential-icon" aria-hidden="true">PDF</div>
+                    <div class="credential-icon">PDF</div>
 
                     <div class="credential-content">
                         <div class="credential-provider">SWAYAM · JUL–OCT 2025</div>
@@ -447,32 +445,27 @@
                     </div>
 
                     <a class="credential-link"
-                       href="documents/swayam-data-science-using-python.pdf"
+                       href="./documents/swayam-data-science-using-python.pdf"
                        target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Open SWAYAM Data Science Using Python certificate">
-                        View Credential <span aria-hidden="true">↗</span>
+                       rel="noopener noreferrer">
+                        View Credential <span>↗</span>
                     </a>
                 </article>
 
                 <article class="credential-card">
-                    <div class="credential-icon" aria-hidden="true">PDF</div>
+                    <div class="credential-icon">PDF</div>
 
                     <div class="credential-content">
                         <div class="credential-provider">CSC INDIA · APR–JUN 2026</div>
                         <h3>AI and Data Science Internship</h3>
-                        <p>
-                            Certificate of completion · APSCHE Student
-                            Internship Initiative
-                        </p>
+                        <p>Certificate of completion · APSCHE Student Internship Initiative</p>
                     </div>
 
                     <a class="credential-link"
-                       href="documents/csc-ai-data-science-internship.pdf"
+                       href="./documents/csc-ai-data-science-internship.pdf"
                        target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Open CSC India AI and Data Science internship certificate">
-                        View Credential <span aria-hidden="true">↗</span>
+                       rel="noopener noreferrer">
+                        View Credential <span>↗</span>
                     </a>
                 </article>
 
@@ -481,7 +474,7 @@
     </section>
 
     <!-- PERSONALITY TRAITS -->
-    <section class="goals section-alt">
+    <section class="goals section-alt" id="traits">
         <div class="section-container">
 
             <div class="section-heading">
@@ -539,26 +532,40 @@
             </p>
 
             <div class="social-links">
+
                 <a href="https://github.com/chaitanya16527"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="social-link">GitHub</a>
+                   class="social-link">
+                    GitHub
+                </a>
 
-                <a href="https://www.linkedin.com/in/chaitanya-kumar-yedoti-b16352314"
+                <a href="https://www.linkedin.com/in/chaitanya-kumar-yedoti-b16352314/"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="social-link">LinkedIn</a>
+                   class="social-link">
+                    LinkedIn
+                </a>
 
                 <a href="mailto:yedotichaitanyakumar@gmail.com"
-                   class="social-link">Email</a>
+                   class="social-link">
+                    Email Me
+                </a>
+
             </div>
+
+            <p class="contact-email">
+                <a href="mailto:yedotichaitanyakumar@gmail.com">
+                    yedotichaitanyakumar@gmail.com
+                </a>
+            </p>
 
         </div>
     </section>
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 Chaitanya Kumar Yedoti. Built with HTML & CSS.</p>
+        <p>© 2026 Chaitanya Kumar Yedoti. Built with HTML &amp; CSS.</p>
     </footer>
 
 </body>
